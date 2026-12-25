@@ -1,0 +1,52 @@
+import '/components/ingredient_item_widget.dart';
+import '/flutter_flow/ff_builtin_enums.dart';
+import '/flutter_flow/flutter_flow_icon_button.dart';
+import '/flutter_flow/flutter_flow_theme.dart';
+import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
+import '/custom_code/widgets/index.dart' as custom_widgets;
+import '/index.dart';
+import 'recipe_details_sausage_stir_fry_widget.dart'
+    show RecipeDetailsSausageStirFryWidget;
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
+
+class RecipeDetailsSausageStirFryModel
+    extends FlutterFlowModel<RecipeDetailsSausageStirFryWidget> {
+  ///  State fields for stateful widgets in this page.
+
+  // Model for IngredientItem.
+  late IngredientItemModel ingredientItemModel1;
+  // Model for IngredientItem.
+  late IngredientItemModel ingredientItemModel2;
+  // Model for IngredientItem.
+  late IngredientItemModel ingredientItemModel3;
+  // Model for IngredientItem.
+  late IngredientItemModel ingredientItemModel4;
+  // Model for IngredientItem.
+  late IngredientItemModel ingredientItemModel5;
+  // Model for IngredientItem.
+  late IngredientItemModel ingredientItemModel6;
+
+  @override
+  void initState(BuildContext context) {
+    ingredientItemModel1 = createModel(context, () => IngredientItemModel());
+    ingredientItemModel2 = createModel(context, () => IngredientItemModel());
+    ingredientItemModel3 = createModel(context, () => IngredientItemModel());
+    ingredientItemModel4 = createModel(context, () => IngredientItemModel());
+    ingredientItemModel5 = createModel(context, () => IngredientItemModel());
+    ingredientItemModel6 = createModel(context, () => IngredientItemModel());
+  }
+
+  @override
+  void dispose() {
+    ingredientItemModel1.dispose();
+    ingredientItemModel2.dispose();
+    ingredientItemModel3.dispose();
+    ingredientItemModel4.dispose();
+    ingredientItemModel5.dispose();
+    ingredientItemModel6.dispose();
+  }
+}
