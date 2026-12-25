@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630814862677",
+    "project_id": "masakje-5a0d2",
+    "storage_bucket": "masakje-5a0d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630814862677:android:48f5b761e7d9c27d64d3dc",
+        "android_client_info": {
+          "package_name": "com.mycompany.masakje"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-kbQpSTlM89242Q50oG4_FBfmx6vyCDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
